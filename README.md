@@ -130,7 +130,7 @@ pero no forman parte de los resultados. `.specify/` y `.github/` también son de
 
 ## Siguiente
 
-Fase 4: usar Shin o potencia como normalización de referencia (como variante registrada) y
-recoger cuotas propias con marca de tiempo para medir CLV (*closing line value*): si un modelo
-anticipa hacia dónde se mueve la cuota, aunque no gane al cierre. El plan completo y los criterios
+Fase 5 (en curso, provisional): predecir el movimiento de la cuota entre la apertura y el cierre.
+Con información pública de la apertura se anticipa menos del 1 % y no da apuestas con CLV a la
+cuota de Pinnacle ([`docs/movimiento.md`](docs/movimiento.md)). El plan completo y los criterios
 para avanzar de fase están en [`docs/plan-modelo.md`](docs/plan-modelo.md).
