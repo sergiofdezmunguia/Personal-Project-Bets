@@ -25,6 +25,26 @@ Registro de lo decidido y de lo que falta por decidir. Añade arriba lo más rec
 
 ## Tomadas
 
+### 2026-12-23: fase 5, predecir el movimiento apertura → cierre (provisional)
+
+- **Qué:** escalón 6 del plan. Softmax con desplazamiento sobre la apertura de Pinnacle (potencia),
+  ajustada al cierre sin margen como etiqueta blanda (`src/movimiento.py`). Dos variantes:
+  `mercado` (desacuerdo de la media y la máxima con Pinnacle) y `mercado_modelo` (además
+  Dixon-Coles, Elo y pi). L2 elegida en 2014/15–2016/17 con una rejilla de 4 valores fijada antes de
+  mirar (`seleccion_fase5.json`: 1e-4 y 1e-3; en `mercado` gana el borde de la rejilla, pero 1e-4 y
+  1e-3 empatan en KL hasta el sexto decimal). Evaluación por ventanas en 2017/18–2024/25.
+  **Motivo:** si nada gana al cierre, la única vía al CLV es anticipar el movimiento (auditoría de
+  la fase 4).
+- **Resultado:** anticipa entre un 0,7 % y un 0,9 % del movimiento (IC lejos de 0). No mejora el log
+  loss del resultado y a la cuota de Pinnacle casi no apuesta (12 y 84 apuestas). El CLV positivo de
+  la cuota máxima del mercado (+1,45 % sin modelo) es comparación de precios entre decenas de casas,
+  no es ejecutable y su ROI no se distingue de 0. Ver `docs/movimiento.md`.
+- **Registro provisional:** el oficial exige el código commiteado. Las 51 filas están en
+  `experiments/registro_provisional_fase5.jsonl`. La evaluación se ejecutó dos veces porque la
+  primera falló al escribir el informe, después de registrar (es determinista; cuentan las dos).
+  Tras el commit se repite contra el registro oficial.
+- **Pendiente:** auditoría de `backtest-auditor`.
+
 ### 2026-11-15: fase 4, normalización del margen, cuotas propias y CLV
 
 - **Normalización de referencia: potencia** (`src/margin.py`). Se eligió con una regla fijada antes

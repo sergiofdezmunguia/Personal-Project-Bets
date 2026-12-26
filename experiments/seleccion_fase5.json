@@ -1,0 +1,24 @@
+{
+  "regla": "mínimo KL medio frente al cierre de Pinnacle (potencia) en 2014/15–2016/17",
+  "hash_datos": "1892d82ff5de5f09",
+  "fecha": "2026-12-23",
+  "kl_apertura": 0.002255,
+  "kl": {
+    "mercado|0.0001": 0.002232,
+    "mercado|0.001": 0.002232,
+    "mercado|0.01": 0.002233,
+    "mercado|0.1": 0.002242,
+    "mercado_modelo|0.0001": 0.002221,
+    "mercado_modelo|0.001": 0.002221,
+    "mercado_modelo|0.01": 0.002223,
+    "mercado_modelo|0.1": 0.002234
+  },
+  "seleccion": {
+    "mercado": {
+      "l2": 0.0001
+    },
+    "mercado_modelo": {
+      "l2": 0.001
+    }
+  }
+}

@@ -5,7 +5,7 @@
 > evaluated them walk-forward on 26,660 matches (8 European leagues, 2017/18–2024/25) against
 > Pinnacle's no-vig closing line, with week-level bootstrap CIs, a hash-chained log of every variant
 > tried and leakage tests validated with deliberate mutants. **Result: nothing beats the closing
-> line.** The best model (LightGBM, no odds as input) is +0.0147 log loss worse [95 % CI +0.0128,
+> line.** *(Project closed, December 2026.)* The best model (LightGBM, no odds as input) is +0.0147 log loss worse [95 % CI +0.0128,
 > +0.0167]. A small apparent edge over the opening line (−0.0001) was audited and rejected: it comes
 > from the de-vig method, not from information. A carefully measured negative result.
 
@@ -26,6 +26,12 @@
 
 Es un proyecto de investigación y simulación. No se apuesta dinero real ni hay apuestas
 automáticas.
+
+> **Estado: proyecto cerrado (diciembre de 2026), con resultado negativo.** El último experimento
+> intentó predecir cómo se mueve la cuota entre la apertura y el cierre: anticipa entre el 0,7 % y
+> el 0,9 % de ese movimiento, y no da una ventaja demostrable. Esa parte
+> ([`docs/movimiento.md`](docs/movimiento.md)) es **provisional**: no se ha repetido contra el
+> registro oficial ni se ha auditado. La temporada 2025/26 queda reservada, sin usar.
 
 ## Resultado: 2017/18–2024/25
 
@@ -130,7 +136,7 @@ pero no forman parte de los resultados. `.specify/` y `.github/` también son de
 
 ## Siguiente
 
-Fase 4: usar Shin o potencia como normalización de referencia (como variante registrada) y
-recoger cuotas propias con marca de tiempo para medir CLV (*closing line value*): si un modelo
-anticipa hacia dónde se mueve la cuota, aunque no gane al cierre. El plan completo y los criterios
+Fase 5 (en curso, provisional): predecir el movimiento de la cuota entre la apertura y el cierre.
+Con información pública de la apertura se anticipa menos del 1 % y no da apuestas con CLV a la
+cuota de Pinnacle ([`docs/movimiento.md`](docs/movimiento.md)). El plan completo y los criterios
 para avanzar de fase están en [`docs/plan-modelo.md`](docs/plan-modelo.md).
